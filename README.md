@@ -4,33 +4,36 @@
 
 ## Design
 
-It's used these components:
-- XIAO ESP32-S3 Sense, MPU6050, VL53L3CX, BMP280, 4-in-1 ESC (Axisflying 30A), N-AI carrier board, 4S LiPo 1300 mAh, 4× EMAX ECO II 2004 3000KV, 3.5" 3-blade props.
+It uses these components:
+
+- XIAO ESP32-S3 Sense (flight controller, Wi-Fi and camera)
+- MPU6050 (IMU), VL53L3CX (ToF), BMP280 (barometer), on I2C headers J4–J6
+- N-AI carrier board with the MT3608 5V boost, a PTC fuse (F1), and four AO3400A MOSFET motor drivers
+- 1S LiPo, 600 mAh
+- 4× 8520 brushed coreless motors
+- 75 mm props
 
 ## Architecture
 
-<img width="1442" height="662" alt="Redd_system" src="https://github.com/user-attachments/assets/c14a6f7e-5c3a-43cf-ab8a-758582cb68b9" />
+<img width="2980" height="1540" alt="nai-lucifer-architecture" src="https://github.com/user-attachments/assets/cc65f330-8300-45a3-ad13-8d13f2d176b0" />
 
 ### PCB
 
-<img width="850" height="855" alt="Screenshot 2026-11-19 003619" src="https://github.com/user-attachments/assets/dcc15902-f87c-41f8-8376-707d36061a0f" />
+<img width="966" height="857" alt="Screenshot 2026-11-30 224437" src="https://github.com/user-attachments/assets/9a6e120b-d6c9-4d3c-876e-37e5dafe624d" />
 
 #### 2D
 
-<img width="864" height="868" alt="Screenshot 2026-11-19 003926" src="https://github.com/user-attachments/assets/5a152906-60fa-43b9-a813-343ad4bc0f32" />
+<img width="870" height="877" alt="Screenshot 2026-11-30 224913" src="https://github.com/user-attachments/assets/3bdfb7b7-138d-4f1f-9e97-9399cfdef7c8" />
 
 #### 3D
 
-<img width="1323" height="923" alt="Screenshot 2026-11-19 003949" src="https://github.com/user-attachments/assets/fa205aec-4622-4822-9683-62b7aa3ffd30" />
-<img width="808" height="784" alt="Screenshot 2026-11-19 004021" src="https://github.com/user-attachments/assets/311f0aa2-d3ce-4eaa-ac3c-b849e1e77116" />
+<img width="1311" height="915" alt="Screenshot 2026-11-30 224844" src="https://github.com/user-attachments/assets/c5b2eaac-3b28-478b-867c-4b8f006eee10" />
+inside KiCad:
+<img width="997" height="929" alt="Screenshot 2026-11-30 234653" src="https://github.com/user-attachments/assets/b65aa953-279a-43f7-8b4e-326316e69098" />
 
 ### Schematic
 
-<img width="1282" height="897" alt="Screenshot 2026-11-18 125311" src="https://github.com/user-attachments/assets/91dd38c1-9001-4f2b-a02b-580dde3ce044" />
-
-### Outline
-
-<img width="1254" height="1251" alt="Screenshot 2026-11-15 161235" src="https://github.com/user-attachments/assets/e48f7955-69a3-4658-9052-7d1fde1bb71c" />
+<img width="1128" height="606" alt="Screenshot 2026-11-30 033047" src="https://github.com/user-attachments/assets/d6ab3c45-02ec-40fd-add3-e9a6ee17afa2" />
 
 ## About
 
